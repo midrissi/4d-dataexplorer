@@ -3,7 +3,7 @@
   "name": "Release v1.5.0-e119931",
   "publishedAt": "2026-08-22T00:24:50Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.0-e119931",
-  "total": 7,
+  "total": 8,
   "platforms": [
     {
       "id": "macos",
@@ -21,6 +21,11 @@
       "downloads": 1
     },
     {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 1
+    },
+    {
       "id": "ios",
       "label": "iOS",
       "downloads": 0
@@ -28,11 +33,6 @@
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
       "downloads": 0
     }
   ],
@@ -68,6 +68,14 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.0-e119931/Data.Explorer_1.5.0-e119931_aarch64.dmg"
+    },
+    {
+      "name": "Data.Explorer_1.5.0-e119931_x64-setup.exe",
+      "downloadCount": 1,
+      "size": 12073342,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.0-e119931/Data.Explorer_1.5.0-e119931_x64-setup.exe"
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64.app.tar.gz",
@@ -164,14 +172,6 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.0-e119931/Data.Explorer_1.5.0-e119931_amd64.deb.sig"
-    },
-    {
-      "name": "Data.Explorer_1.5.0-e119931_x64-setup.exe",
-      "downloadCount": 0,
-      "size": 12073342,
-      "contentType": "application/zip",
-      "platform": "windows",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.0-e119931/Data.Explorer_1.5.0-e119931_x64-setup.exe"
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64-setup.exe.sig",

@@ -3,11 +3,16 @@
   "name": "Release v1.4.0-c5a0333",
   "publishedAt": "2026-08-18T23:01:31Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.4.0-c5a0333",
-  "total": 5,
+  "total": 6,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
+      "downloads": 2
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
       "downloads": 2
     },
     {
@@ -18,11 +23,6 @@
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 1
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
       "downloads": 1
     },
     {
@@ -54,6 +54,14 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-c5a0333/Data.Explorer_1.4.0-c5a0333_aarch64.app.tar.gz"
     },
     {
+      "name": "Data.Explorer_1.4.0-c5a0333_x64-setup.exe",
+      "downloadCount": 2,
+      "size": 11101005,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-c5a0333/Data.Explorer_1.4.0-c5a0333_x64-setup.exe"
+    },
+    {
       "name": "Data-Explorer_1.4.0-c5a0333_android-aarch64.apk",
       "downloadCount": 1,
       "size": 29549270,
@@ -68,14 +76,6 @@
       "contentType": "application/zip",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-c5a0333/Data.Explorer_1.4.0-c5a0333_amd64.AppImage"
-    },
-    {
-      "name": "Data.Explorer_1.4.0-c5a0333_x64-setup.exe",
-      "downloadCount": 1,
-      "size": 11101005,
-      "contentType": "application/zip",
-      "platform": "windows",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-c5a0333/Data.Explorer_1.4.0-c5a0333_x64-setup.exe"
     },
     {
       "name": "install-desktop.ps1",

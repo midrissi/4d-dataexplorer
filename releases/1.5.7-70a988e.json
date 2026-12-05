@@ -3,7 +3,7 @@
   "name": "Release v1.5.7-70a988e",
   "publishedAt": "2026-09-05T23:13:58Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.7-70a988e",
-  "total": 5,
+  "total": 6,
   "platforms": [
     {
       "id": "macos",
@@ -13,6 +13,11 @@
     {
       "id": "web",
       "label": "Web",
+      "downloads": 1
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
       "downloads": 1
     },
     {
@@ -28,11 +33,6 @@
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
       "downloads": 0
     }
   ],
@@ -92,6 +92,14 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-70a988e/Data.Explorer_1.5.7-70a988e_amd64.AppImage.sig"
+    },
+    {
+      "name": "Data.Explorer_1.5.7-70a988e_x64-setup.exe",
+      "downloadCount": 1,
+      "size": 13319642,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-70a988e/Data.Explorer_1.5.7-70a988e_x64-setup.exe"
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64-setup.exe.sig",
@@ -196,14 +204,6 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-70a988e/Data.Explorer_1.5.7-70a988e_amd64.deb.sig"
-    },
-    {
-      "name": "Data.Explorer_1.5.7-70a988e_x64-setup.exe",
-      "downloadCount": 0,
-      "size": 13319642,
-      "contentType": "application/zip",
-      "platform": "windows",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-70a988e/Data.Explorer_1.5.7-70a988e_x64-setup.exe"
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64.app.tar.gz",

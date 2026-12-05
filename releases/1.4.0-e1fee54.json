@@ -3,8 +3,13 @@
   "name": "Release v1.4.0-e1fee54",
   "publishedAt": "2026-08-18T21:58:51Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.4.0-e1fee54",
-  "total": 0,
+  "total": 1,
   "platforms": [
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 1
+    },
     {
       "id": "android",
       "label": "Android",
@@ -29,14 +34,17 @@
       "id": "web",
       "label": "Web",
       "downloads": 0
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
-      "downloads": 0
     }
   ],
   "assets": [
+    {
+      "name": "Data.Explorer_1.4.0-e1fee54_x64-setup.exe",
+      "downloadCount": 1,
+      "size": 11098237,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-e1fee54/Data.Explorer_1.4.0-e1fee54_x64-setup.exe"
+    },
     {
       "name": "Data-Explorer_1.4.0-e1fee54_aarch64.zip",
       "downloadCount": 0,
@@ -124,14 +132,6 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-e1fee54/Data.Explorer_1.4.0-e1fee54_amd64.deb.sig"
-    },
-    {
-      "name": "Data.Explorer_1.4.0-e1fee54_x64-setup.exe",
-      "downloadCount": 0,
-      "size": 11098237,
-      "contentType": "application/zip",
-      "platform": "windows",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-e1fee54/Data.Explorer_1.4.0-e1fee54_x64-setup.exe"
     },
     {
       "name": "Data.Explorer_1.4.0-e1fee54_x64-setup.exe.sig",
