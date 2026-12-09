@@ -3,12 +3,12 @@
   "name": "Release v1.5.0-263c98f",
   "publishedAt": "2026-08-23T16:17:48Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.0-263c98f",
-  "total": 3,
+  "total": 4,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 2
+      "downloads": 3
     },
     {
       "id": "windows",
@@ -39,7 +39,7 @@
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 18,
+      "downloadCount": 19,
       "size": 6280,
       "contentType": "application/json",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-263c98f_aarch64.app.tar.gz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 15556140,
       "contentType": "application/zip",
       "platform": "macos",

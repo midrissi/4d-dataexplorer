@@ -3,12 +3,12 @@
   "name": "Release v1.5.7-0a7af92",
   "publishedAt": "2026-09-06T01:58:51Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.7-0a7af92",
-  "total": 14,
+  "total": 15,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 11
+      "downloads": 12
     },
     {
       "id": "android",
@@ -39,11 +39,19 @@
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 2578,
+      "downloadCount": 2579,
       "size": 2590,
       "contentType": "application/json",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-0a7af92/latest.json"
+    },
+    {
+      "name": "Data.Explorer_1.5.7-0a7af92_aarch64.app.tar.gz",
+      "downloadCount": 4,
+      "size": 15637776,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-0a7af92/Data.Explorer_1.5.7-0a7af92_aarch64.app.tar.gz"
     },
     {
       "name": "Data-Explorer_1.5.7-0a7af92_aarch64.zip",
@@ -52,14 +60,6 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-0a7af92/Data-Explorer_1.5.7-0a7af92_aarch64.zip"
-    },
-    {
-      "name": "Data.Explorer_1.5.7-0a7af92_aarch64.app.tar.gz",
-      "downloadCount": 3,
-      "size": 15637776,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-0a7af92/Data.Explorer_1.5.7-0a7af92_aarch64.app.tar.gz"
     },
     {
       "name": "Data.Explorer_1.5.7-0a7af92_x64.app.tar.gz",
