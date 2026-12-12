@@ -1,5 +1,5 @@
 {
-  "total": 175,
+  "total": 176,
   "releaseCount": 32,
   "platforms": [
     {
@@ -10,7 +10,7 @@
     {
       "id": "windows",
       "label": "Windows",
-      "downloads": 33
+      "downloads": 34
     },
     {
       "id": "web",
@@ -33,14 +33,14 @@
       "downloads": 2
     }
   ],
-  "fetchedAt": "2026-12-11T08:48:33.857Z",
+  "fetchedAt": "2026-12-12T02:04:09.846Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
     {
       "tag": "v1.5.7-d094ae0",
       "file": "releases/1.5.7-d094ae0.json",
-      "total": 21,
+      "total": 22,
       "publishedAt": "2026-10-17T06:05:56Z"
     },
     {
