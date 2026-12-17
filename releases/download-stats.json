@@ -1,26 +1,26 @@
 {
-  "total": 390,
+  "total": 395,
   "releaseCount": 35,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 208
+      "downloads": 210
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 57
+      "downloads": 58
     },
     {
       "id": "windows",
       "label": "Windows",
-      "downloads": 50
+      "downloads": 51
     },
     {
       "id": "web",
       "label": "Web",
-      "downloads": 31
+      "downloads": 32
     },
     {
       "id": "android",
@@ -33,7 +33,7 @@
       "downloads": 17
     }
   ],
-  "fetchedAt": "2026-12-17T14:59:48.829Z",
+  "fetchedAt": "2026-12-17T15:00:06.075Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
@@ -154,13 +154,13 @@
     {
       "tag": "v1.5.0-3c0127a",
       "file": "releases/1.5.0-3c0127a.json",
-      "total": 13,
+      "total": 15,
       "publishedAt": "2026-09-04T21:56:24Z"
     },
     {
       "tag": "v1.5.0-3908ae2",
       "file": "releases/1.5.0-3908ae2.json",
-      "total": 4,
+      "total": 7,
       "publishedAt": "2026-08-22T14:14:29Z"
     },
     {
