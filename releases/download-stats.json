@@ -33,21 +33,21 @@
       "downloads": 29
     }
   ],
-  "fetchedAt": "2026-12-17T16:47:34.126Z",
+  "fetchedAt": "2026-12-17T16:47:52.568Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
-    {
-      "tag": "v1.5.11",
-      "file": "releases/1.5.11.json",
-      "total": 0,
-      "publishedAt": "2026-12-17T16:47:32Z"
-    },
     {
       "tag": "v1.5.11-cdd5f8a",
       "file": "releases/1.5.11-cdd5f8a.json",
       "total": 0,
       "publishedAt": "2026-12-17T16:47:20Z"
+    },
+    {
+      "tag": "v1.5.11",
+      "file": "releases/1.5.11.json",
+      "total": 0,
+      "publishedAt": "2026-12-17T16:47:32Z"
     },
     {
       "tag": "v1.5.10-facfd52",
