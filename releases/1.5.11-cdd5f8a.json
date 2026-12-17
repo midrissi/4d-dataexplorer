@@ -3,8 +3,13 @@
   "name": "Release v1.5.11-cdd5f8a",
   "publishedAt": "2026-12-17T16:47:20Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.11-cdd5f8a",
-  "total": 1,
+  "total": 4,
   "platforms": [
+    {
+      "id": "macos",
+      "label": "macOS",
+      "downloads": 3
+    },
     {
       "id": "web",
       "label": "Web",
@@ -23,11 +28,6 @@
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
-    },
-    {
-      "id": "macos",
-      "label": "macOS",
       "downloads": 0
     },
     {
@@ -142,12 +142,76 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/4d-ide-structure_0.1.0.4de"
     },
     {
+      "name": "Data-Explorer_1.5.11-cdd5f8a_aarch64.zip",
+      "downloadCount": 1,
+      "size": 15997082,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data-Explorer_1.5.11-cdd5f8a_aarch64.zip"
+    },
+    {
+      "name": "Data-Explorer_1.5.11-cdd5f8a_aarch64.zip.sha256",
+      "downloadCount": 1,
+      "size": 107,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data-Explorer_1.5.11-cdd5f8a_aarch64.zip.sha256"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz",
+      "downloadCount": 1,
+      "size": 16231873,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz.sig",
+      "downloadCount": 1,
+      "size": 444,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz.sig"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.dmg",
+      "downloadCount": 1,
+      "size": 16067413,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.dmg"
+    },
+    {
       "name": "DataExplorer.zip",
       "downloadCount": 1,
       "size": 10007140,
       "contentType": "application/zip",
       "platform": "web",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/DataExplorer.zip"
+    },
+    {
+      "name": "fix-macos-quarantine.sh",
+      "downloadCount": 1,
+      "size": 3958,
+      "contentType": "application/x-sh",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/fix-macos-quarantine.sh"
+    },
+    {
+      "name": "install-desktop.ps1",
+      "downloadCount": 1,
+      "size": 1500,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/install-desktop.ps1"
+    },
+    {
+      "name": "install-desktop.sh",
+      "downloadCount": 1,
+      "size": 3880,
+      "contentType": "application/x-sh",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/install-desktop.sh"
     },
     {
       "name": "4D.Code_1.5.11-cdd5f8a_amd64.AppImage",
@@ -198,46 +262,6 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/4D.Code-1.5.11-cdd5f8a-1.x86_64.rpm.sig"
     },
     {
-      "name": "Data-Explorer_1.5.11-cdd5f8a_aarch64.zip",
-      "downloadCount": 0,
-      "size": 15997082,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data-Explorer_1.5.11-cdd5f8a_aarch64.zip"
-    },
-    {
-      "name": "Data-Explorer_1.5.11-cdd5f8a_aarch64.zip.sha256",
-      "downloadCount": 0,
-      "size": 107,
-      "contentType": "application/octet-stream",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data-Explorer_1.5.11-cdd5f8a_aarch64.zip.sha256"
-    },
-    {
-      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz",
-      "downloadCount": 0,
-      "size": 16231873,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz"
-    },
-    {
-      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz.sig",
-      "downloadCount": 0,
-      "size": 444,
-      "contentType": "application/zip",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.app.tar.gz.sig"
-    },
-    {
-      "name": "Data.Explorer_1.5.11-cdd5f8a_aarch64.dmg",
-      "downloadCount": 0,
-      "size": 16067413,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.dmg"
-    },
-    {
       "name": "Data.Explorer_1.5.11-cdd5f8a_amd64.AppImage",
       "downloadCount": 0,
       "size": 97446392,
@@ -270,6 +294,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_amd64.deb.sig"
     },
     {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_x64-setup.exe",
+      "downloadCount": 0,
+      "size": 13847448,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_x64-setup.exe"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_x64-setup.exe.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_x64-setup.exe.sig"
+    },
+    {
       "name": "Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm",
       "downloadCount": 0,
       "size": 17921236,
@@ -284,30 +324,6 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm.sig"
-    },
-    {
-      "name": "fix-macos-quarantine.sh",
-      "downloadCount": 0,
-      "size": 3958,
-      "contentType": "application/x-sh",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/fix-macos-quarantine.sh"
-    },
-    {
-      "name": "install-desktop.ps1",
-      "downloadCount": 0,
-      "size": 1500,
-      "contentType": "application/octet-stream",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/install-desktop.ps1"
-    },
-    {
-      "name": "install-desktop.sh",
-      "downloadCount": 0,
-      "size": 3880,
-      "contentType": "application/x-sh",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/install-desktop.sh"
     },
     {
       "name": "linuxdeploy-07333c6-x86_64.AppImage",
