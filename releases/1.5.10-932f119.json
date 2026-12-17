@@ -60,6 +60,54 @@
       "contentType": "application/zip",
       "platform": "ios",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data-Explorer_1.5.10-932f119_ios-sim-release.zip"
+    },
+    {
+      "name": "Data.Explorer_1.5.10-932f119_amd64.AppImage",
+      "downloadCount": 0,
+      "size": 97446392,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer_1.5.10-932f119_amd64.AppImage"
+    },
+    {
+      "name": "Data.Explorer_1.5.10-932f119_amd64.AppImage.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer_1.5.10-932f119_amd64.AppImage.sig"
+    },
+    {
+      "name": "Data.Explorer_1.5.10-932f119_amd64.deb",
+      "downloadCount": 0,
+      "size": 17914612,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer_1.5.10-932f119_amd64.deb"
+    },
+    {
+      "name": "Data.Explorer_1.5.10-932f119_amd64.deb.sig",
+      "downloadCount": 0,
+      "size": 464,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer_1.5.10-932f119_amd64.deb.sig"
+    },
+    {
+      "name": "Data.Explorer-1.5.10-932f119-1.x86_64.rpm",
+      "downloadCount": 0,
+      "size": 17920373,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer-1.5.10-932f119-1.x86_64.rpm"
+    },
+    {
+      "name": "Data.Explorer-1.5.10-932f119-1.x86_64.rpm.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data.Explorer-1.5.10-932f119-1.x86_64.rpm.sig"
     }
   ]
 }
