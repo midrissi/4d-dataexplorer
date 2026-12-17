@@ -1,47 +1,53 @@
 {
-  "total": 176,
-  "releaseCount": 34,
+  "total": 390,
+  "releaseCount": 35,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 108
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
-      "downloads": 34
-    },
-    {
-      "id": "web",
-      "label": "Web",
-      "downloads": 13
-    },
-    {
-      "id": "android",
-      "label": "Android",
-      "downloads": 12
+      "downloads": 208
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 7
+      "downloads": 57
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 50
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 31
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "downloads": 27
     },
     {
       "id": "ios",
       "label": "iOS",
-      "downloads": 2
+      "downloads": 17
     }
   ],
-  "fetchedAt": "2026-12-17T14:36:34.441Z",
+  "fetchedAt": "2026-12-17T14:59:48.829Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
     {
       "tag": "v1.5.10-facfd52",
       "file": "releases/1.5.10-facfd52.json",
-      "total": 0,
+      "total": 3,
       "publishedAt": "2026-12-17T14:32:44Z"
+    },
+    {
+      "tag": "v1.5.10-932f119",
+      "file": "releases/1.5.10-932f119.json",
+      "total": 0,
+      "publishedAt": "2026-12-17T14:59:32Z"
     },
     {
       "tag": "v1.5.10",
@@ -52,103 +58,103 @@
     {
       "tag": "v1.5.7-d094ae0",
       "file": "releases/1.5.7-d094ae0.json",
-      "total": 22,
+      "total": 35,
       "publishedAt": "2026-10-17T06:05:56Z"
     },
     {
       "tag": "v1.5.7-8a93303",
       "file": "releases/1.5.7-8a93303.json",
-      "total": 28,
+      "total": 49,
       "publishedAt": "2026-09-05T12:17:50Z"
     },
     {
       "tag": "v1.5.7-70a988e",
       "file": "releases/1.5.7-70a988e.json",
-      "total": 6,
+      "total": 19,
       "publishedAt": "2026-09-05T23:13:58Z"
     },
     {
       "tag": "v1.5.7-653c16e",
       "file": "releases/1.5.7-653c16e.json",
-      "total": 15,
+      "total": 36,
       "publishedAt": "2026-09-05T03:46:43Z"
     },
     {
       "tag": "v1.5.7-0a7af92",
       "file": "releases/1.5.7-0a7af92.json",
-      "total": 15,
+      "total": 28,
       "publishedAt": "2026-09-06T01:58:51Z"
     },
     {
       "tag": "v1.5.7",
       "file": "releases/1.5.7.json",
-      "total": 0,
+      "total": 1,
       "publishedAt": "2026-09-05T03:46:50Z"
     },
     {
       "tag": "v1.5.5",
       "file": "releases/1.5.5.json",
-      "total": 1,
+      "total": 2,
       "publishedAt": "2026-09-05T02:25:29Z"
     },
     {
       "tag": "v1.5.0-e119931",
       "file": "releases/1.5.0-e119931.json",
-      "total": 8,
+      "total": 21,
       "publishedAt": "2026-08-22T00:24:50Z"
     },
     {
       "tag": "v1.5.0-d285e79",
       "file": "releases/1.5.0-d285e79.json",
-      "total": 4,
+      "total": 17,
       "publishedAt": "2026-08-22T15:25:37Z"
     },
     {
       "tag": "v1.5.0-cd6d936",
       "file": "releases/1.5.0-cd6d936.json",
-      "total": 15,
+      "total": 28,
       "publishedAt": "2026-08-24T01:10:55Z"
     },
     {
       "tag": "v1.5.0-c7d5ec4",
       "file": "releases/1.5.0-c7d5ec4.json",
-      "total": 2,
+      "total": 15,
       "publishedAt": "2026-08-23T00:37:32Z"
     },
     {
       "tag": "v1.5.0-bc70d8e",
       "file": "releases/1.5.0-bc70d8e.json",
-      "total": 3,
+      "total": 16,
       "publishedAt": "2026-08-22T21:34:58Z"
     },
     {
       "tag": "v1.5.0-a0ba050",
       "file": "releases/1.5.0-a0ba050.json",
-      "total": 3,
+      "total": 16,
       "publishedAt": "2026-08-22T03:23:33Z"
     },
     {
       "tag": "v1.5.0-8b7b1f7",
       "file": "releases/1.5.0-8b7b1f7.json",
-      "total": 3,
+      "total": 16,
       "publishedAt": "2026-08-23T02:36:26Z"
     },
     {
       "tag": "v1.5.0-87b9d09",
       "file": "releases/1.5.0-87b9d09.json",
-      "total": 3,
+      "total": 16,
       "publishedAt": "2026-08-21T23:04:08Z"
     },
     {
       "tag": "v1.5.0-3dd7378",
       "file": "releases/1.5.0-3dd7378.json",
-      "total": 4,
+      "total": 17,
       "publishedAt": "2026-08-23T18:51:03Z"
     },
     {
       "tag": "v1.5.0-3c0127a",
       "file": "releases/1.5.0-3c0127a.json",
-      "total": 2,
+      "total": 13,
       "publishedAt": "2026-09-04T21:56:24Z"
     },
     {

@@ -3,43 +3,43 @@
   "name": "Release v1.5.0-e119931",
   "publishedAt": "2026-08-22T00:24:50Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.0-e119931",
-  "total": 8,
+  "total": 21,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 5
-    },
-    {
-      "id": "android",
-      "label": "Android",
-      "downloads": 1
-    },
-    {
-      "id": "web",
-      "label": "Web",
-      "downloads": 1
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
-      "downloads": 1
-    },
-    {
-      "id": "ios",
-      "label": "iOS",
-      "downloads": 0
+      "downloads": 11
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
+      "downloads": 3
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "downloads": 2
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 2
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 2
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "downloads": 1
     }
   ],
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 30,
+      "downloadCount": 31,
       "size": 6280,
       "contentType": "application/json",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_aarch64.app.tar.gz",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 14397195,
       "contentType": "application/zip",
       "platform": "macos",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_android-aarch64.apk",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 30528146,
       "contentType": "application/vnd.android.package-archive",
       "platform": "android",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_aarch64.dmg",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 14239597,
       "contentType": "application/zip",
       "platform": "macos",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64-setup.exe",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 12073342,
       "contentType": "application/zip",
       "platform": "windows",
@@ -79,7 +79,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64.app.tar.gz",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 14875332,
       "contentType": "application/zip",
       "platform": "macos",
@@ -87,7 +87,7 @@
     },
     {
       "name": "DataExplorer.zip",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 8421657,
       "contentType": "application/zip",
       "platform": "web",
@@ -95,7 +95,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_aarch64.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 14172144,
       "contentType": "application/zip",
       "platform": "macos",
@@ -103,7 +103,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_aarch64.zip.sha256",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 106,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_ios-sim-release.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 12069301,
       "contentType": "application/zip",
       "platform": "ios",
@@ -119,7 +119,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_x86_64.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 14724431,
       "contentType": "application/zip",
       "platform": "macos",
@@ -127,7 +127,7 @@
     },
     {
       "name": "Data-Explorer_1.5.0-e119931_x86_64.zip.sha256",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 105,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -135,7 +135,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_aarch64.app.tar.gz.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -143,7 +143,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_amd64.AppImage",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 94722552,
       "contentType": "application/zip",
       "platform": "linux",
@@ -151,7 +151,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_amd64.AppImage.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -159,7 +159,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_amd64.deb",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 15867508,
       "contentType": "application/zip",
       "platform": "linux",
@@ -167,7 +167,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_amd64.deb.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 432,
       "contentType": "application/zip",
       "platform": null,
@@ -175,7 +175,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64-setup.exe.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -183,7 +183,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64.app.tar.gz.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -191,7 +191,7 @@
     },
     {
       "name": "Data.Explorer_1.5.0-e119931_x64.dmg",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 14793314,
       "contentType": "application/zip",
       "platform": "macos",
@@ -199,7 +199,7 @@
     },
     {
       "name": "Data.Explorer-1.5.0-e119931-1.x86_64.rpm",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 15866724,
       "contentType": "application/zip",
       "platform": "linux",
@@ -207,7 +207,7 @@
     },
     {
       "name": "Data.Explorer-1.5.0-e119931-1.x86_64.rpm.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -215,7 +215,7 @@
     },
     {
       "name": "fix-macos-quarantine.sh",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3954,
       "contentType": "application/x-sh",
       "platform": null,
@@ -223,7 +223,7 @@
     },
     {
       "name": "install-desktop.ps1",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 1496,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -231,7 +231,7 @@
     },
     {
       "name": "install-desktop.sh",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3876,
       "contentType": "application/x-sh",
       "platform": null,

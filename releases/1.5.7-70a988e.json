@@ -3,43 +3,43 @@
   "name": "Release v1.5.7-70a988e",
   "publishedAt": "2026-09-05T23:13:58Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.7-70a988e",
-  "total": 6,
+  "total": 19,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 4
-    },
-    {
-      "id": "web",
-      "label": "Web",
-      "downloads": 1
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
-      "downloads": 1
-    },
-    {
-      "id": "android",
-      "label": "Android",
-      "downloads": 0
-    },
-    {
-      "id": "ios",
-      "label": "iOS",
-      "downloads": 0
+      "downloads": 10
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
+      "downloads": 3
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 2
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 2
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "downloads": 1
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "downloads": 1
     }
   ],
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 22,
+      "downloadCount": 23,
       "size": 2590,
       "contentType": "application/json",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_aarch64.app.tar.gz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 15637466,
       "contentType": "application/zip",
       "platform": "macos",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_aarch64.app.tar.gz.sig",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -63,7 +63,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_aarch64.zip",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 15409906,
       "contentType": "application/zip",
       "platform": "macos",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_aarch64.zip.sha256",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 106,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -79,7 +79,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_aarch64.dmg",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 15486208,
       "contentType": "application/zip",
       "platform": "macos",
@@ -87,7 +87,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_amd64.AppImage.sig",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -95,7 +95,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64-setup.exe",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 13319642,
       "contentType": "application/zip",
       "platform": "windows",
@@ -103,7 +103,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64-setup.exe.sig",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64.app.tar.gz.sig",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -119,7 +119,7 @@
     },
     {
       "name": "DataExplorer.zip",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 9617202,
       "contentType": "application/zip",
       "platform": "web",
@@ -127,7 +127,7 @@
     },
     {
       "name": "fix-macos-quarantine.sh",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 3954,
       "contentType": "application/x-sh",
       "platform": null,
@@ -135,7 +135,7 @@
     },
     {
       "name": "install-desktop.ps1",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 1496,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -143,7 +143,7 @@
     },
     {
       "name": "install-desktop.sh",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 3876,
       "contentType": "application/x-sh",
       "platform": null,
@@ -151,7 +151,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_android-aarch64.apk",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 31797118,
       "contentType": "application/vnd.android.package-archive",
       "platform": "android",
@@ -159,7 +159,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_ios-sim-release.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 13300047,
       "contentType": "application/zip",
       "platform": "ios",
@@ -167,7 +167,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_x86_64.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 15966250,
       "contentType": "application/zip",
       "platform": "macos",
@@ -175,7 +175,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-70a988e_x86_64.zip.sha256",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 105,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -183,7 +183,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_amd64.AppImage",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 95955448,
       "contentType": "application/zip",
       "platform": "linux",
@@ -191,7 +191,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_amd64.deb",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17099850,
       "contentType": "application/zip",
       "platform": "linux",
@@ -199,7 +199,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_amd64.deb.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 432,
       "contentType": "application/zip",
       "platform": null,
@@ -207,7 +207,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64.app.tar.gz",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 16118253,
       "contentType": "application/zip",
       "platform": "macos",
@@ -215,7 +215,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-70a988e_x64.dmg",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 16033322,
       "contentType": "application/zip",
       "platform": "macos",
@@ -223,7 +223,7 @@
     },
     {
       "name": "Data.Explorer-1.5.7-70a988e-1.x86_64.rpm",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17099714,
       "contentType": "application/zip",
       "platform": "linux",
@@ -231,7 +231,7 @@
     },
     {
       "name": "Data.Explorer-1.5.7-70a988e-1.x86_64.rpm.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,

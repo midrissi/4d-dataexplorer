@@ -3,43 +3,43 @@
   "name": "Release v1.5.7-653c16e",
   "publishedAt": "2026-09-05T03:46:43Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.7-653c16e",
-  "total": 15,
+  "total": 36,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 11
-    },
-    {
-      "id": "web",
-      "label": "Web",
-      "downloads": 2
-    },
-    {
-      "id": "windows",
-      "label": "Windows",
-      "downloads": 2
-    },
-    {
-      "id": "android",
-      "label": "Android",
-      "downloads": 0
-    },
-    {
-      "id": "ios",
-      "label": "iOS",
-      "downloads": 0
+      "downloads": 21
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 0
+      "downloads": 6
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 4
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 3
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "downloads": 1
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "downloads": 1
     }
   ],
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 4,
+      "downloadCount": 5,
       "size": 2590,
       "contentType": "application/json",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "4D-Code_1.5.7-653c16e_aarch64.zip",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 9903396,
       "contentType": "application/zip",
       "platform": null,
@@ -55,7 +55,7 @@
     },
     {
       "name": "4D-Code_1.5.7-653c16e_extensions.zip",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 51849445,
       "contentType": "application/zip",
       "platform": null,
@@ -63,7 +63,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_aarch64.app.tar.gz.sig",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 404,
       "contentType": "application/zip",
       "platform": null,
@@ -71,7 +71,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_aarch64.app.tar.gz",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 15636201,
       "contentType": "application/zip",
       "platform": "macos",
@@ -79,7 +79,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_aarch64.app.tar.gz.sig",
-      "downloadCount": 3,
+      "downloadCount": 4,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -87,7 +87,7 @@
     },
     {
       "name": "4D-Code_1.5.7-653c16e_web.zip",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 5740006,
       "contentType": "application/zip",
       "platform": null,
@@ -95,7 +95,7 @@
     },
     {
       "name": "4d-ide-4d-lsp_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 6986,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -103,7 +103,7 @@
     },
     {
       "name": "4d-ide-cline_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 51770410,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -111,7 +111,7 @@
     },
     {
       "name": "4d-ide-core_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 13216,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -119,7 +119,7 @@
     },
     {
       "name": "4d-ide-daylane_0.3.2.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 31775,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -127,7 +127,7 @@
     },
     {
       "name": "4d-ide-explorer_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 6796,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -135,7 +135,7 @@
     },
     {
       "name": "4d-ide-git_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 99434,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -143,7 +143,7 @@
     },
     {
       "name": "4d-ide-icons_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 3368,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -151,7 +151,7 @@
     },
     {
       "name": "4d-ide-method_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 7117,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -159,7 +159,7 @@
     },
     {
       "name": "4d-ide-preferences_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 3086,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -167,7 +167,7 @@
     },
     {
       "name": "4d-ide-project-settings_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 2862,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -175,7 +175,7 @@
     },
     {
       "name": "4d-ide-structure_0.1.0.4de",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 3181,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -183,7 +183,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_aarch64.app.tar.gz",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 10074777,
       "contentType": "application/zip",
       "platform": "macos",
@@ -191,7 +191,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_aarch64.dmg",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 10008345,
       "contentType": "application/x-apple-diskimage",
       "platform": "macos",
@@ -199,7 +199,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_amd64.AppImage.sig",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 428,
       "contentType": "application/pgp-signature",
       "platform": null,
@@ -207,7 +207,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_x64.app.tar.gz.sig",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 404,
       "contentType": "application/zip",
       "platform": null,
@@ -215,7 +215,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_aarch64.zip",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 15409778,
       "contentType": "application/zip",
       "platform": "macos",
@@ -223,7 +223,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_aarch64.dmg",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 15483935,
       "contentType": "application/zip",
       "platform": "macos",
@@ -231,7 +231,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_amd64.AppImage.sig",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -239,7 +239,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_x64.app.tar.gz.sig",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 412,
       "contentType": "application/zip",
       "platform": null,
@@ -247,7 +247,7 @@
     },
     {
       "name": "DataExplorer.zip",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 9615814,
       "contentType": "application/zip",
       "platform": "web",
@@ -255,7 +255,7 @@
     },
     {
       "name": "fix-macos-quarantine.sh",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 3954,
       "contentType": "application/x-sh",
       "platform": null,
@@ -263,7 +263,7 @@
     },
     {
       "name": "ide-latest.json",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 2528,
       "contentType": "application/json",
       "platform": null,
@@ -271,7 +271,7 @@
     },
     {
       "name": "install-desktop.ps1",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 1496,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -279,7 +279,7 @@
     },
     {
       "name": "install-desktop.sh",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "size": 3876,
       "contentType": "application/x-sh",
       "platform": null,
@@ -287,7 +287,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_x64-setup.exe",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 8429021,
       "contentType": "application/x-msdownload",
       "platform": "windows",
@@ -295,7 +295,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_x64-setup.exe.sig",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 428,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -303,7 +303,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_aarch64.zip.sha256",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 106,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -311,7 +311,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_x64-setup.exe",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 13317357,
       "contentType": "application/zip",
       "platform": "windows",
@@ -319,7 +319,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_x64-setup.exe.sig",
-      "downloadCount": 1,
+      "downloadCount": 2,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
@@ -327,7 +327,7 @@
     },
     {
       "name": "4D-Code_1.5.7-653c16e_x86_64.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 10323544,
       "contentType": "application/zip",
       "platform": null,
@@ -335,7 +335,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_amd64.AppImage",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 88631800,
       "contentType": "application/vnd.appimage",
       "platform": "linux",
@@ -343,7 +343,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_amd64.deb",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 11489716,
       "contentType": "application/x-debian-package",
       "platform": "linux",
@@ -351,7 +351,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_amd64.deb.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 424,
       "contentType": "application/pgp-signature",
       "platform": null,
@@ -359,7 +359,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_x64.app.tar.gz",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 10438625,
       "contentType": "application/zip",
       "platform": "macos",
@@ -367,7 +367,7 @@
     },
     {
       "name": "4D.Code_1.5.7-653c16e_x64.dmg",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 10429291,
       "contentType": "application/x-apple-diskimage",
       "platform": "macos",
@@ -375,7 +375,7 @@
     },
     {
       "name": "4D.Code-1.5.7-653c16e-1.x86_64.rpm",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 11490521,
       "contentType": "application/x-rpm",
       "platform": "linux",
@@ -383,7 +383,7 @@
     },
     {
       "name": "4D.Code-1.5.7-653c16e-1.x86_64.rpm.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 428,
       "contentType": "application/pgp-signature",
       "platform": null,
@@ -391,7 +391,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_android-aarch64.apk",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 31796950,
       "contentType": "application/vnd.android.package-archive",
       "platform": "android",
@@ -399,7 +399,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_ios-sim-release.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 13298085,
       "contentType": "application/zip",
       "platform": "ios",
@@ -407,7 +407,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_x86_64.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 15965715,
       "contentType": "application/zip",
       "platform": "macos",
@@ -415,7 +415,7 @@
     },
     {
       "name": "Data-Explorer_1.5.7-653c16e_x86_64.zip.sha256",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 105,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -423,7 +423,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_amd64.AppImage",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 95955448,
       "contentType": "application/zip",
       "platform": "linux",
@@ -431,7 +431,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_amd64.deb",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17098904,
       "contentType": "application/zip",
       "platform": "linux",
@@ -439,7 +439,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_amd64.deb.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 432,
       "contentType": "application/zip",
       "platform": null,
@@ -447,7 +447,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_x64.app.tar.gz",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 16117297,
       "contentType": "application/zip",
       "platform": "macos",
@@ -455,7 +455,7 @@
     },
     {
       "name": "Data.Explorer_1.5.7-653c16e_x64.dmg",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 16031222,
       "contentType": "application/zip",
       "platform": "macos",
@@ -463,7 +463,7 @@
     },
     {
       "name": "Data.Explorer-1.5.7-653c16e-1.x86_64.rpm",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17098581,
       "contentType": "application/zip",
       "platform": "linux",
@@ -471,7 +471,7 @@
     },
     {
       "name": "Data.Explorer-1.5.7-653c16e-1.x86_64.rpm.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 436,
       "contentType": "application/zip",
       "platform": null,
