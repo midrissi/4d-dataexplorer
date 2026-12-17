@@ -3,8 +3,13 @@
   "name": "Release v1.5.11-cdd5f8a",
   "publishedAt": "2026-12-17T16:47:20Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.11-cdd5f8a",
-  "total": 0,
+  "total": 1,
   "platforms": [
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 1
+    },
     {
       "id": "android",
       "label": "Android",
@@ -26,11 +31,6 @@
       "downloads": 0
     },
     {
-      "id": "web",
-      "label": "Web",
-      "downloads": 0
-    },
-    {
       "id": "windows",
       "label": "Windows",
       "downloads": 0
@@ -39,7 +39,7 @@
   "assets": [
     {
       "name": "4D-Code_1.5.11-cdd5f8a_extensions.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 70547026,
       "contentType": "application/zip",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "4D-Code_1.5.11-cdd5f8a_web.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 5954276,
       "contentType": "application/zip",
       "platform": null,
@@ -55,7 +55,7 @@
     },
     {
       "name": "4d-ide-4d-lsp_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 6986,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -63,7 +63,7 @@
     },
     {
       "name": "4d-ide-cline_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 70464186,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -71,7 +71,7 @@
     },
     {
       "name": "4d-ide-core_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 13222,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -79,7 +79,7 @@
     },
     {
       "name": "4d-ide-daylane_0.3.2.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 31733,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -87,7 +87,7 @@
     },
     {
       "name": "4d-ide-explorer_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 6800,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -95,7 +95,7 @@
     },
     {
       "name": "4d-ide-git_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 107823,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -103,7 +103,7 @@
     },
     {
       "name": "4d-ide-icons_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3377,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -111,7 +111,7 @@
     },
     {
       "name": "4d-ide-method_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 7140,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -119,7 +119,7 @@
     },
     {
       "name": "4d-ide-preferences_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3085,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -127,7 +127,7 @@
     },
     {
       "name": "4d-ide-project-settings_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 2899,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -135,11 +135,19 @@
     },
     {
       "name": "4d-ide-structure_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3209,
       "contentType": "application/octet-stream",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/4d-ide-structure_0.1.0.4de"
+    },
+    {
+      "name": "DataExplorer.zip",
+      "downloadCount": 1,
+      "size": 10007140,
+      "contentType": "application/zip",
+      "platform": "web",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/DataExplorer.zip"
     },
     {
       "name": "Data-Explorer_1.5.11-cdd5f8a_aarch64.zip",
@@ -182,12 +190,52 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_aarch64.dmg"
     },
     {
-      "name": "DataExplorer.zip",
+      "name": "Data.Explorer_1.5.11-cdd5f8a_amd64.AppImage",
       "downloadCount": 0,
-      "size": 10007140,
+      "size": 97446392,
       "contentType": "application/zip",
-      "platform": "web",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/DataExplorer.zip"
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_amd64.AppImage"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_amd64.AppImage.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_amd64.AppImage.sig"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_amd64.deb",
+      "downloadCount": 0,
+      "size": 17915338,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_amd64.deb"
+    },
+    {
+      "name": "Data.Explorer_1.5.11-cdd5f8a_amd64.deb.sig",
+      "downloadCount": 0,
+      "size": 464,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer_1.5.11-cdd5f8a_amd64.deb.sig"
+    },
+    {
+      "name": "Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm",
+      "downloadCount": 0,
+      "size": 17921236,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm"
+    },
+    {
+      "name": "Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-cdd5f8a/Data.Explorer-1.5.11-cdd5f8a-1.x86_64.rpm.sig"
     },
     {
       "name": "fix-macos-quarantine.sh",

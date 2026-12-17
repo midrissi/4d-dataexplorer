@@ -3,8 +3,13 @@
   "name": "Release v1.5.10-932f119",
   "publishedAt": "2026-12-17T14:59:32Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.10-932f119",
-  "total": 2,
+  "total": 7,
   "platforms": [
+    {
+      "id": "linux",
+      "label": "Linux",
+      "downloads": 3
+    },
     {
       "id": "web",
       "label": "Web",
@@ -13,17 +18,12 @@
     {
       "id": "android",
       "label": "Android",
-      "downloads": 0
+      "downloads": 1
     },
     {
       "id": "ios",
       "label": "iOS",
-      "downloads": 0
-    },
-    {
-      "id": "linux",
-      "label": "Linux",
-      "downloads": 0
+      "downloads": 1
     },
     {
       "id": "macos",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Data-Explorer_1.5.10-932f119_android-aarch64.apk",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 31942011,
       "contentType": "application/vnd.android.package-archive",
       "platform": "android",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Data-Explorer_1.5.10-932f119_ios-sim-release.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 13754908,
       "contentType": "application/zip",
       "platform": "ios",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Data.Explorer_1.5.10-932f119_amd64.AppImage",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 97446392,
       "contentType": "application/zip",
       "platform": "linux",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Data.Explorer_1.5.10-932f119_amd64.AppImage.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 468,
       "contentType": "application/zip",
       "platform": null,
@@ -79,7 +79,7 @@
     },
     {
       "name": "Data.Explorer_1.5.10-932f119_amd64.deb",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17914612,
       "contentType": "application/zip",
       "platform": "linux",
@@ -87,7 +87,7 @@
     },
     {
       "name": "Data.Explorer_1.5.10-932f119_amd64.deb.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 464,
       "contentType": "application/zip",
       "platform": null,
@@ -95,7 +95,7 @@
     },
     {
       "name": "Data.Explorer-1.5.10-932f119-1.x86_64.rpm",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 17920373,
       "contentType": "application/zip",
       "platform": "linux",
@@ -103,7 +103,7 @@
     },
     {
       "name": "Data.Explorer-1.5.10-932f119-1.x86_64.rpm.sig",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 468,
       "contentType": "application/zip",
       "platform": null,
