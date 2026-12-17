@@ -3,8 +3,13 @@
   "name": "Release v1.5.10-932f119",
   "publishedAt": "2026-12-17T14:59:32Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.10-932f119",
-  "total": 0,
+  "total": 2,
   "platforms": [
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 2
+    },
     {
       "id": "android",
       "label": "Android",
@@ -26,11 +31,6 @@
       "downloads": 0
     },
     {
-      "id": "web",
-      "label": "Web",
-      "downloads": 0
-    },
-    {
       "id": "windows",
       "label": "Windows",
       "downloads": 0
@@ -39,11 +39,27 @@
   "assets": [
     {
       "name": "DataExplorer.zip",
-      "downloadCount": 0,
+      "downloadCount": 2,
       "size": 10006843,
       "contentType": "application/zip",
       "platform": "web",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/DataExplorer.zip"
+    },
+    {
+      "name": "Data-Explorer_1.5.10-932f119_android-aarch64.apk",
+      "downloadCount": 0,
+      "size": 31942011,
+      "contentType": "application/vnd.android.package-archive",
+      "platform": "android",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data-Explorer_1.5.10-932f119_android-aarch64.apk"
+    },
+    {
+      "name": "Data-Explorer_1.5.10-932f119_ios-sim-release.zip",
+      "downloadCount": 0,
+      "size": 13754908,
+      "contentType": "application/zip",
+      "platform": "ios",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-932f119/Data-Explorer_1.5.10-932f119_ios-sim-release.zip"
     }
   ]
 }
