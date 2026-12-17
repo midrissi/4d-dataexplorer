@@ -38,6 +38,14 @@
   ],
   "assets": [
     {
+      "name": "4D-Code_1.5.10-facfd52_aarch64.zip",
+      "downloadCount": 0,
+      "size": 10274122,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D-Code_1.5.10-facfd52_aarch64.zip"
+    },
+    {
       "name": "4D-Code_1.5.10-facfd52_extensions.zip",
       "downloadCount": 0,
       "size": 70547221,
@@ -140,6 +148,38 @@
       "contentType": "application/octet-stream",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-structure_0.1.0.4de"
+    },
+    {
+      "name": "4D.Code_1.5.10-facfd52_aarch64.app.tar.gz",
+      "downloadCount": 0,
+      "size": 10459983,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D.Code_1.5.10-facfd52_aarch64.app.tar.gz"
+    },
+    {
+      "name": "4D.Code_1.5.10-facfd52_aarch64.app.tar.gz.sig",
+      "downloadCount": 0,
+      "size": 436,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D.Code_1.5.10-facfd52_aarch64.app.tar.gz.sig"
+    },
+    {
+      "name": "4D.Code.app.tar.gz",
+      "downloadCount": 0,
+      "size": 10459983,
+      "contentType": "application/x-gtar",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D.Code.app.tar.gz"
+    },
+    {
+      "name": "4D.Code.app.tar.gz.sig",
+      "downloadCount": 0,
+      "size": 436,
+      "contentType": "application/pgp-signature",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D.Code.app.tar.gz.sig"
     },
     {
       "name": "DataExplorer.zip",
