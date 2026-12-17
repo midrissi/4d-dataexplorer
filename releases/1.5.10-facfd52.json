@@ -38,6 +38,110 @@
   ],
   "assets": [
     {
+      "name": "4D-Code_1.5.10-facfd52_extensions.zip",
+      "downloadCount": 0,
+      "size": 70547221,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D-Code_1.5.10-facfd52_extensions.zip"
+    },
+    {
+      "name": "4D-Code_1.5.10-facfd52_web.zip",
+      "downloadCount": 0,
+      "size": 5954199,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4D-Code_1.5.10-facfd52_web.zip"
+    },
+    {
+      "name": "4d-ide-4d-lsp_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 6986,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-4d-lsp_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-cline_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 70464185,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-cline_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-core_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 13222,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-core_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-daylane_0.3.2.4de",
+      "downloadCount": 0,
+      "size": 31732,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-daylane_0.3.2.4de"
+    },
+    {
+      "name": "4d-ide-explorer_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 6800,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-explorer_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-git_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 107823,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-git_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-icons_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3377,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-icons_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-method_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 7140,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-method_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-preferences_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3086,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-preferences_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-project-settings_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 2899,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-project-settings_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-structure_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3208,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.10-facfd52/4d-ide-structure_0.1.0.4de"
+    },
+    {
       "name": "DataExplorer.zip",
       "downloadCount": 0,
       "size": 10006843,
