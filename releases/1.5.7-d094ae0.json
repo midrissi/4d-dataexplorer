@@ -3,17 +3,17 @@
   "name": "Release v1.5.7-d094ae0",
   "publishedAt": "2026-10-17T06:05:56Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.7-d094ae0",
-  "total": 35,
+  "total": 37,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 21
+      "downloads": 22
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 6
+      "downloads": 7
     },
     {
       "id": "android",
@@ -46,20 +46,20 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/latest.json"
     },
     {
+      "name": "Data-Explorer_1.5.7-d094ae0_aarch64.zip",
+      "downloadCount": 5,
+      "size": 15424581,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data-Explorer_1.5.7-d094ae0_aarch64.zip"
+    },
+    {
       "name": "Data.Explorer_1.5.7-d094ae0_aarch64.dmg",
       "downloadCount": 5,
       "size": 15501165,
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_aarch64.dmg"
-    },
-    {
-      "name": "Data-Explorer_1.5.7-d094ae0_aarch64.zip",
-      "downloadCount": 4,
-      "size": 15424581,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data-Explorer_1.5.7-d094ae0_aarch64.zip"
     },
     {
       "name": "Data.Explorer_1.5.7-d094ae0_aarch64.app.tar.gz",
@@ -92,6 +92,14 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_amd64.AppImage.sig"
+    },
+    {
+      "name": "Data.Explorer_1.5.7-d094ae0_amd64.deb",
+      "downloadCount": 3,
+      "size": 17104680,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_amd64.deb"
     },
     {
       "name": "Data.Explorer_1.5.7-d094ae0_x64.app.tar.gz",
@@ -172,14 +180,6 @@
       "contentType": "application/zip",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_amd64.AppImage"
-    },
-    {
-      "name": "Data.Explorer_1.5.7-d094ae0_amd64.deb",
-      "downloadCount": 2,
-      "size": 17104680,
-      "contentType": "application/zip",
-      "platform": "linux",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_amd64.deb"
     },
     {
       "name": "Data.Explorer_1.5.7-d094ae0_amd64.deb.sig",

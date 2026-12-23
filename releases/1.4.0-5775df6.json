@@ -3,17 +3,17 @@
   "name": "Release v1.4.0-5775df6",
   "publishedAt": "2026-08-17T22:56:45Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.4.0-5775df6",
-  "total": 19,
+  "total": 21,
   "platforms": [
     {
       "id": "macos",
       "label": "macOS",
-      "downloads": 11
+      "downloads": 12
     },
     {
       "id": "linux",
       "label": "Linux",
-      "downloads": 3
+      "downloads": 4
     },
     {
       "id": "windows",
@@ -52,6 +52,14 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data.Explorer_1.4.0-5775df6_x64.dmg"
+    },
+    {
+      "name": "Data-Explorer_1.4.0-5775df6_aarch64.zip",
+      "downloadCount": 2,
+      "size": 13100114,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data-Explorer_1.4.0-5775df6_aarch64.zip"
     },
     {
       "name": "Data-Explorer_1.4.0-5775df6_aarch64.zip.sha256",
@@ -102,6 +110,14 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data.Explorer_1.4.0-5775df6_amd64.AppImage.sig"
     },
     {
+      "name": "Data.Explorer_1.4.0-5775df6_amd64.deb",
+      "downloadCount": 2,
+      "size": 14801720,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data.Explorer_1.4.0-5775df6_amd64.deb"
+    },
+    {
       "name": "Data.Explorer_1.4.0-5775df6_amd64.deb.sig",
       "downloadCount": 2,
       "size": 432,
@@ -150,14 +166,6 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/fix-macos-quarantine.sh"
     },
     {
-      "name": "Data-Explorer_1.4.0-5775df6_aarch64.zip",
-      "downloadCount": 1,
-      "size": 13100114,
-      "contentType": "application/zip",
-      "platform": "macos",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data-Explorer_1.4.0-5775df6_aarch64.zip"
-    },
-    {
       "name": "Data-Explorer_1.4.0-5775df6_android-aarch64.apk",
       "downloadCount": 1,
       "size": 29226082,
@@ -188,14 +196,6 @@
       "contentType": "application/zip",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data.Explorer_1.4.0-5775df6_amd64.AppImage"
-    },
-    {
-      "name": "Data.Explorer_1.4.0-5775df6_amd64.deb",
-      "downloadCount": 1,
-      "size": 14801720,
-      "contentType": "application/zip",
-      "platform": "linux",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.4.0-5775df6/Data.Explorer_1.4.0-5775df6_amd64.deb"
     },
     {
       "name": "Data.Explorer_1.4.0-5775df6_x64.app.tar.gz",
