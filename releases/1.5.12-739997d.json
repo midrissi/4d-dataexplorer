@@ -3,8 +3,13 @@
   "name": "Release v1.5.12-739997d",
   "publishedAt": "2026-12-24T10:10:11Z",
   "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/v1.5.12-739997d",
-  "total": 0,
+  "total": 1,
   "platforms": [
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 1
+    },
     {
       "id": "android",
       "label": "Android",
@@ -26,11 +31,6 @@
       "downloads": 0
     },
     {
-      "id": "web",
-      "label": "Web",
-      "downloads": 0
-    },
-    {
       "id": "windows",
       "label": "Windows",
       "downloads": 0
@@ -39,7 +39,7 @@
   "assets": [
     {
       "name": "4D-Code_1.5.12-739997d_extensions.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 106519873,
       "contentType": "application/zip",
       "platform": null,
@@ -47,7 +47,7 @@
     },
     {
       "name": "4D-Code_1.5.12-739997d_web.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 5954298,
       "contentType": "application/zip",
       "platform": null,
@@ -55,7 +55,7 @@
     },
     {
       "name": "4d-ide-4d-lsp_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 6953,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -63,7 +63,7 @@
     },
     {
       "name": "4d-ide-cline_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 106391157,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -71,7 +71,7 @@
     },
     {
       "name": "4d-ide-core_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 13106,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -79,7 +79,7 @@
     },
     {
       "name": "4d-ide-daylane_0.3.2.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 31766,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -87,7 +87,7 @@
     },
     {
       "name": "4d-ide-explorer_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 6742,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -95,7 +95,7 @@
     },
     {
       "name": "4d-ide-git_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 108816,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -103,7 +103,7 @@
     },
     {
       "name": "4d-ide-icons_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3344,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -111,7 +111,7 @@
     },
     {
       "name": "4d-ide-method_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 7045,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -119,7 +119,7 @@
     },
     {
       "name": "4d-ide-preferences_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3056,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -127,7 +127,7 @@
     },
     {
       "name": "4d-ide-project-settings_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 2876,
       "contentType": "application/octet-stream",
       "platform": null,
@@ -135,11 +135,19 @@
     },
     {
       "name": "4d-ide-structure_0.1.0.4de",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "size": 3162,
       "contentType": "application/octet-stream",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4d-ide-structure_0.1.0.4de"
+    },
+    {
+      "name": "DataExplorer.zip",
+      "downloadCount": 1,
+      "size": 10007367,
+      "contentType": "application/zip",
+      "platform": "web",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/DataExplorer.zip"
     },
     {
       "name": "Data-Explorer_1.5.12-739997d_aarch64.zip",
@@ -198,12 +206,12 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_aarch64.dmg"
     },
     {
-      "name": "DataExplorer.zip",
+      "name": "Data.Explorer_1.5.12-739997d_x64.dmg",
       "downloadCount": 0,
-      "size": 10007367,
+      "size": 16637094,
       "contentType": "application/zip",
-      "platform": "web",
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/DataExplorer.zip"
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64.dmg"
     },
     {
       "name": "fix-macos-quarantine.sh",
