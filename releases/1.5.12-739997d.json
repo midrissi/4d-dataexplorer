@@ -38,6 +38,14 @@
   ],
   "assets": [
     {
+      "name": "4D-Code_1.5.12-739997d_extensions.zip",
+      "downloadCount": 0,
+      "size": 106519873,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D-Code_1.5.12-739997d_extensions.zip"
+    },
+    {
       "name": "4D-Code_1.5.12-739997d_web.zip",
       "downloadCount": 0,
       "size": 5954298,
@@ -52,6 +60,14 @@
       "contentType": "application/octet-stream",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4d-ide-4d-lsp_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-cline_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 106391157,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4d-ide-cline_0.1.0.4de"
     },
     {
       "name": "4d-ide-core_0.1.0.4de",
