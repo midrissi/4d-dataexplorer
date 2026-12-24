@@ -1,6 +1,6 @@
 {
   "total": 573,
-  "releaseCount": 36,
+  "releaseCount": 37,
   "platforms": [
     {
       "id": "macos",
@@ -33,10 +33,16 @@
       "downloads": 30
     }
   ],
-  "fetchedAt": "2026-12-24T01:04:30.185Z",
+  "fetchedAt": "2026-12-24T09:23:58.016Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
+    {
+      "tag": "v1.5.11-e915ec3",
+      "file": "releases/1.5.11-e915ec3.json",
+      "total": 0,
+      "publishedAt": "2026-12-24T09:23:45Z"
+    },
     {
       "tag": "v1.5.11",
       "file": "releases/1.5.11.json",
