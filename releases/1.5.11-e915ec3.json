@@ -36,5 +36,110 @@
       "downloads": 0
     }
   ],
-  "assets": []
+  "assets": [
+    {
+      "name": "4D-Code_1.5.11-e915ec3_extensions.zip",
+      "downloadCount": 0,
+      "size": 106519638,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D-Code_1.5.11-e915ec3_extensions.zip"
+    },
+    {
+      "name": "4D-Code_1.5.11-e915ec3_web.zip",
+      "downloadCount": 0,
+      "size": 5954276,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D-Code_1.5.11-e915ec3_web.zip"
+    },
+    {
+      "name": "4d-ide-4d-lsp_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 6954,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-4d-lsp_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-cline_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 106391157,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-cline_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-core_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 13106,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-core_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-daylane_0.3.2.4de",
+      "downloadCount": 0,
+      "size": 31765,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-daylane_0.3.2.4de"
+    },
+    {
+      "name": "4d-ide-explorer_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 6742,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-explorer_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-git_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 108815,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-git_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-icons_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3340,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-icons_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-method_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 7044,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-method_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-preferences_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3055,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-preferences_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-project-settings_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 2875,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-project-settings_0.1.0.4de"
+    },
+    {
+      "name": "4d-ide-structure_0.1.0.4de",
+      "downloadCount": 0,
+      "size": 3162,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4d-ide-structure_0.1.0.4de"
+    }
+  ]
 }
