@@ -1,6 +1,6 @@
 {
   "total": 573,
-  "releaseCount": 37,
+  "releaseCount": 38,
   "platforms": [
     {
       "id": "macos",
@@ -33,7 +33,7 @@
       "downloads": 30
     }
   ],
-  "fetchedAt": "2026-12-24T09:26:43.774Z",
+  "fetchedAt": "2026-12-24T09:28:03.945Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
@@ -186,6 +186,12 @@
       "file": "releases/ide-latest.json",
       "total": 0,
       "publishedAt": "2026-09-05T02:54:55Z"
+    },
+    {
+      "tag": "desktop-latest",
+      "file": "releases/desktop-latest.json",
+      "total": 0,
+      "publishedAt": "2026-12-24T09:27:50Z"
     },
     {
       "tag": "v1.4.0-ffa5cd5",

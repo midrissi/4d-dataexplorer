@@ -1,0 +1,49 @@
+{
+  "tag": "desktop-latest",
+  "name": "Data Explorer updater (desktop-latest)",
+  "publishedAt": "2026-12-24T09:27:50Z",
+  "htmlUrl": "https://github.com/midrissi/4d-dataexplorer/releases/tag/desktop-latest",
+  "total": 0,
+  "platforms": [
+    {
+      "id": "android",
+      "label": "Android",
+      "downloads": 0
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "downloads": 0
+    },
+    {
+      "id": "linux",
+      "label": "Linux",
+      "downloads": 0
+    },
+    {
+      "id": "macos",
+      "label": "macOS",
+      "downloads": 0
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "downloads": 0
+    },
+    {
+      "id": "windows",
+      "label": "Windows",
+      "downloads": 0
+    }
+  ],
+  "assets": [
+    {
+      "name": "latest.json",
+      "downloadCount": 0,
+      "size": 2590,
+      "contentType": "application/json",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/desktop-latest/latest.json"
+    }
+  ]
+}
