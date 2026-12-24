@@ -182,6 +182,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data-Explorer_1.5.12-739997d_ios-sim-release.zip"
     },
     {
+      "name": "Data-Explorer_1.5.12-739997d_x86_64.zip",
+      "downloadCount": 0,
+      "size": 16574520,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data-Explorer_1.5.12-739997d_x86_64.zip"
+    },
+    {
+      "name": "Data-Explorer_1.5.12-739997d_x86_64.zip.sha256",
+      "downloadCount": 0,
+      "size": 106,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data-Explorer_1.5.12-739997d_x86_64.zip.sha256"
+    },
+    {
       "name": "Data.Explorer_1.5.12-739997d_aarch64.app.tar.gz",
       "downloadCount": 0,
       "size": 16231933,
@@ -204,6 +220,22 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_aarch64.dmg"
+    },
+    {
+      "name": "Data.Explorer_1.5.12-739997d_x64.app.tar.gz",
+      "downloadCount": 0,
+      "size": 16734042,
+      "contentType": "application/zip",
+      "platform": "macos",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64.app.tar.gz"
+    },
+    {
+      "name": "Data.Explorer_1.5.12-739997d_x64.app.tar.gz.sig",
+      "downloadCount": 0,
+      "size": 444,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64.app.tar.gz.sig"
     },
     {
       "name": "Data.Explorer_1.5.12-739997d_x64.dmg",
