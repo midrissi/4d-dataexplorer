@@ -169,7 +169,7 @@
       "name": "4D.Code_1.5.12-739997d_amd64.deb",
       "downloadCount": 0,
       "size": 12013524,
-      "contentType": "application/zip",
+      "contentType": "application/x-debian-package",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code_1.5.12-739997d_amd64.deb"
     },
@@ -177,7 +177,7 @@
       "name": "4D.Code_1.5.12-739997d_amd64.deb.sig",
       "downloadCount": 0,
       "size": 456,
-      "contentType": "application/zip",
+      "contentType": "application/pgp-signature",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code_1.5.12-739997d_amd64.deb.sig"
     },
@@ -185,7 +185,7 @@
       "name": "4D.Code-1.5.12-739997d-1.x86_64.rpm",
       "downloadCount": 0,
       "size": 12015684,
-      "contentType": "application/zip",
+      "contentType": "application/x-rpm",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code-1.5.12-739997d-1.x86_64.rpm"
     },
@@ -193,7 +193,7 @@
       "name": "4D.Code-1.5.12-739997d-1.x86_64.rpm.sig",
       "downloadCount": 0,
       "size": 460,
-      "contentType": "application/zip",
+      "contentType": "application/pgp-signature",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code-1.5.12-739997d-1.x86_64.rpm.sig"
     },
@@ -302,6 +302,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_amd64.deb.sig"
     },
     {
+      "name": "Data.Explorer_1.5.12-739997d_x64-setup.exe",
+      "downloadCount": 0,
+      "size": 13845331,
+      "contentType": "application/zip",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64-setup.exe"
+    },
+    {
+      "name": "Data.Explorer_1.5.12-739997d_x64-setup.exe.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64-setup.exe.sig"
+    },
+    {
       "name": "Data.Explorer_1.5.12-739997d_x64.app.tar.gz",
       "downloadCount": 0,
       "size": 16734042,
@@ -372,6 +388,14 @@
       "contentType": "application/vnd.appimage",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/linuxdeploy-07333c6-x86_64.AppImage"
+    },
+    {
+      "name": "linuxdeploy-plugin-appimage.AppImage",
+      "downloadCount": 0,
+      "size": 16529912,
+      "contentType": "application/vnd.appimage",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/linuxdeploy-plugin-appimage.AppImage"
     }
   ]
 }
