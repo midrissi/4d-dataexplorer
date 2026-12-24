@@ -150,6 +150,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D-Code_1.5.11-e915ec3_x86_64.zip"
     },
     {
+      "name": "4D.Code_1.5.11-e915ec3_amd64.deb",
+      "downloadCount": 0,
+      "size": 12013818,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D.Code_1.5.11-e915ec3_amd64.deb"
+    },
+    {
+      "name": "4D.Code_1.5.11-e915ec3_amd64.deb.sig",
+      "downloadCount": 0,
+      "size": 456,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D.Code_1.5.11-e915ec3_amd64.deb.sig"
+    },
+    {
       "name": "4D.Code_1.5.11-e915ec3_x64.app.tar.gz",
       "downloadCount": 0,
       "size": 10833461,
@@ -172,6 +188,22 @@
       "contentType": "application/x-apple-diskimage",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D.Code_1.5.11-e915ec3_x64.dmg"
+    },
+    {
+      "name": "4D.Code-1.5.11-e915ec3-1.x86_64.rpm",
+      "downloadCount": 0,
+      "size": 12015849,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D.Code-1.5.11-e915ec3-1.x86_64.rpm"
+    },
+    {
+      "name": "4D.Code-1.5.11-e915ec3-1.x86_64.rpm.sig",
+      "downloadCount": 0,
+      "size": 460,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11-e915ec3/4D.Code-1.5.11-e915ec3-1.x86_64.rpm.sig"
     },
     {
       "name": "4D.Code.app.tar.gz",
