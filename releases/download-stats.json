@@ -1,5 +1,5 @@
 {
-  "total": 573,
+  "total": 574,
   "releaseCount": 38,
   "platforms": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "web",
       "label": "Web",
-      "downloads": 49
+      "downloads": 50
     },
     {
       "id": "android",
@@ -33,7 +33,7 @@
       "downloads": 30
     }
   ],
-  "fetchedAt": "2026-12-24T09:28:03.945Z",
+  "fetchedAt": "2026-12-24T09:43:38.594Z",
   "sourceUrl": "https://github.com/midrissi/4d-dataexplorer/releases",
   "mocked": false,
   "releases": [
@@ -46,7 +46,7 @@
     {
       "tag": "v1.5.11",
       "file": "releases/1.5.11.json",
-      "total": 1,
+      "total": 2,
       "publishedAt": "2026-12-17T16:47:32Z"
     },
     {
