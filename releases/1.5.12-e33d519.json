@@ -161,7 +161,7 @@
       "name": "4D.Code_1.5.12-e33d519_amd64.deb",
       "downloadCount": 0,
       "size": 12013482,
-      "contentType": "application/zip",
+      "contentType": "application/x-debian-package",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/4D.Code_1.5.12-e33d519_amd64.deb"
     },
@@ -169,7 +169,7 @@
       "name": "4D.Code_1.5.12-e33d519_amd64.deb.sig",
       "downloadCount": 0,
       "size": 456,
-      "contentType": "application/zip",
+      "contentType": "application/pgp-signature",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/4D.Code_1.5.12-e33d519_amd64.deb.sig"
     },
@@ -193,7 +193,7 @@
       "name": "4D.Code-1.5.12-e33d519-1.x86_64.rpm",
       "downloadCount": 0,
       "size": 12015808,
-      "contentType": "application/zip",
+      "contentType": "application/x-rpm",
       "platform": "linux",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/4D.Code-1.5.12-e33d519-1.x86_64.rpm"
     },
@@ -201,9 +201,25 @@
       "name": "4D.Code-1.5.12-e33d519-1.x86_64.rpm.sig",
       "downloadCount": 0,
       "size": 460,
-      "contentType": "application/zip",
+      "contentType": "application/pgp-signature",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/4D.Code-1.5.12-e33d519-1.x86_64.rpm.sig"
+    },
+    {
+      "name": "linuxdeploy-07333c6-x86_64.AppImage",
+      "downloadCount": 0,
+      "size": 19810808,
+      "contentType": "application/vnd.appimage",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/linuxdeploy-07333c6-x86_64.AppImage"
+    },
+    {
+      "name": "linuxdeploy-plugin-appimage.AppImage",
+      "downloadCount": 0,
+      "size": 16529912,
+      "contentType": "application/vnd.appimage",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-e33d519/linuxdeploy-plugin-appimage.AppImage"
     }
   ]
 }
