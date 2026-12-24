@@ -142,6 +142,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4d-ide-structure_0.1.0.4de"
     },
     {
+      "name": "Data-Explorer_1.5.12-739997d_android-aarch64.apk",
+      "downloadCount": 0,
+      "size": 31946347,
+      "contentType": "application/vnd.android.package-archive",
+      "platform": "android",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data-Explorer_1.5.12-739997d_android-aarch64.apk"
+    },
+    {
+      "name": "Data-Explorer_1.5.12-739997d_ios-sim-release.zip",
+      "downloadCount": 0,
+      "size": 13754300,
+      "contentType": "application/zip",
+      "platform": "ios",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data-Explorer_1.5.12-739997d_ios-sim-release.zip"
+    },
+    {
       "name": "DataExplorer.zip",
       "downloadCount": 0,
       "size": 10007367,
