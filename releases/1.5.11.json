@@ -44,6 +44,14 @@
       "contentType": "application/zip",
       "platform": "web",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11/DataExplorer.zip"
+    },
+    {
+      "name": "latest.json",
+      "downloadCount": 0,
+      "size": 2590,
+      "contentType": "application/json",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.11/latest.json"
     }
   ]
 }
