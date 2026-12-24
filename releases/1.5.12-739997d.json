@@ -222,6 +222,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_aarch64.dmg"
     },
     {
+      "name": "Data.Explorer_1.5.12-739997d_amd64.AppImage",
+      "downloadCount": 0,
+      "size": 97454584,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_amd64.AppImage"
+    },
+    {
+      "name": "Data.Explorer_1.5.12-739997d_amd64.AppImage.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_amd64.AppImage.sig"
+    },
+    {
       "name": "Data.Explorer_1.5.12-739997d_amd64.deb",
       "downloadCount": 0,
       "size": 17914666,
@@ -260,6 +276,22 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer_1.5.12-739997d_x64.dmg"
+    },
+    {
+      "name": "Data.Explorer-1.5.12-739997d-1.x86_64.rpm",
+      "downloadCount": 0,
+      "size": 17920424,
+      "contentType": "application/zip",
+      "platform": "linux",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer-1.5.12-739997d-1.x86_64.rpm"
+    },
+    {
+      "name": "Data.Explorer-1.5.12-739997d-1.x86_64.rpm.sig",
+      "downloadCount": 0,
+      "size": 468,
+      "contentType": "application/zip",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/Data.Explorer-1.5.12-739997d-1.x86_64.rpm.sig"
     },
     {
       "name": "fix-macos-quarantine.sh",
