@@ -182,6 +182,22 @@
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code_1.5.12-739997d_amd64.deb.sig"
     },
     {
+      "name": "4D.Code_1.5.12-739997d_x64-setup.exe",
+      "downloadCount": 0,
+      "size": 8749149,
+      "contentType": "application/x-msdownload",
+      "platform": "windows",
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code_1.5.12-739997d_x64-setup.exe"
+    },
+    {
+      "name": "4D.Code_1.5.12-739997d_x64-setup.exe.sig",
+      "downloadCount": 0,
+      "size": 460,
+      "contentType": "application/octet-stream",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.12-739997d/4D.Code_1.5.12-739997d_x64-setup.exe.sig"
+    },
+    {
       "name": "4D.Code-1.5.12-739997d-1.x86_64.rpm",
       "downloadCount": 0,
       "size": 12015684,
