@@ -39,7 +39,7 @@
   "assets": [
     {
       "name": "latest.json",
-      "downloadCount": 2178,
+      "downloadCount": 2192,
       "size": 2590,
       "contentType": "application/json",
       "platform": null,
@@ -76,6 +76,14 @@
       "contentType": "application/zip",
       "platform": null,
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_x64-setup.exe.sig"
+    },
+    {
+      "name": "fix-macos-quarantine.sh",
+      "downloadCount": 4,
+      "size": 3954,
+      "contentType": "application/x-sh",
+      "platform": null,
+      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/fix-macos-quarantine.sh"
     },
     {
       "name": "Data.Explorer_1.5.7-d094ae0_aarch64.app.tar.gz.sig",
@@ -124,14 +132,6 @@
       "contentType": "application/zip",
       "platform": "macos",
       "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/Data.Explorer_1.5.7-d094ae0_x64.dmg"
-    },
-    {
-      "name": "fix-macos-quarantine.sh",
-      "downloadCount": 3,
-      "size": 3954,
-      "contentType": "application/x-sh",
-      "platform": null,
-      "browserDownloadUrl": "https://github.com/midrissi/4d-dataexplorer/releases/download/v1.5.7-d094ae0/fix-macos-quarantine.sh"
     },
     {
       "name": "Data-Explorer_1.5.7-d094ae0_aarch64.zip.sha256",
